@@ -99,6 +99,7 @@ in
       nixfmt
       gnupg
       mdfried
+      file
     ];
   };
 }
