@@ -55,6 +55,9 @@
     enable = true;
   };
 
+  programs.ghidra.enable = true;
+  programs.ghidra.gdb = true;
+
   # Don't forget to set a password with ‘passwd’.
   users.users = {
     tannerw = {

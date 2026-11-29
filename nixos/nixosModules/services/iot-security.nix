@@ -60,6 +60,7 @@
       wireshark
       hashid
       inspectrum
+      mdbook
     ];
   };
 }
