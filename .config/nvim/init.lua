@@ -435,13 +435,13 @@ vim.api.nvim_create_autocmd('TextYankPost', {
   end,
 })
 -- Typst compile
-vim.api.nvim_create_autocmd('BufWritePost', {
-  desc = 'TypstCompile',
-  pattern = '*.typ',
-  callback = function()
-    vim.cmd(':silent !typst compile %')
-  end,
-})
+-- vim.api.nvim_create_autocmd('BufWritePost', {
+--   desc = 'TypstCompile',
+--   pattern = '*.typ',
+--   callback = function()
+--     vim.cmd(':silent !typst compile %')
+--   end,
+-- })
 -- }}}
 
 -- Status Line {{{
