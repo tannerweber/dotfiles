@@ -58,6 +58,12 @@
   programs.ghidra.enable = true;
   programs.ghidra.gdb = true;
 
+  virtualisation.podman = {
+    enable = true;
+    dockerCompat = true;
+    defaultNetwork.settings.dns_enabled = true;
+  };
+
   # Don't forget to set a password with ‘passwd’.
   users.users = {
     tannerw = {
