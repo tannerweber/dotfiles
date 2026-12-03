@@ -56,6 +56,9 @@
       stlink-gui
       gcc-arm-embedded
       gqrx
+      gnuradio
+      sdrpp
+      aircrack-ng
       binwalk
       wireshark
       hashid
