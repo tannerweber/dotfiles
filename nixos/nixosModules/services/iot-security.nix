@@ -7,6 +7,7 @@
 
 {
   options = {
+    # Add user to "dialout" and "plugdev"
     myModIotSecurity.enable = lib.mkEnableOption "iot security modules";
   };
 
@@ -64,6 +65,7 @@
       hashid
       inspectrum
       mdbook
+      binutils
     ];
   };
 }

@@ -49,14 +49,10 @@
 
   services.displayManager.defaultSession = "plasma";
   hardware.bluetooth.enable = true;
-  services.system76-scheduler.enable = true;
 
   programs.nix-ld = {
     enable = true;
   };
-
-  programs.ghidra.enable = true;
-  programs.ghidra.gdb = true;
 
   virtualisation.podman = {
     enable = true;
@@ -72,7 +68,6 @@
       extraGroups = [
         "networkmanager"
         "wheel"
-        "dialout"
       ];
       shell = pkgs.fish;
     };
