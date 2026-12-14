@@ -22,7 +22,7 @@
     services.xserver.videoDrivers = [ "nvidia" ]; # Don't use nouveau drivers.
 
     environment.systemPackages = with pkgs; [
-      nvtopPackages.nvidia
+      nvtop
     ];
   };
 }
