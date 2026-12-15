@@ -6,7 +6,7 @@
 }:
 
 let
-  desktop = "re.sonny.Junction.desktop";
+  junction = "re.sonny.Junction.desktop";
 in
 {
   options = {
@@ -20,14 +20,14 @@ in
     xdg.mimeApps = {
       enable = true;
       defaultApplications = {
-        "text/*" = desktop;
-        "x-scheme-handler/http" = desktop;
-        "x-scheme-handler/https" = desktop;
-        "application/pdf" = desktop;
-        "x-scheme-handler/file" = desktop;
-        "image/png" = desktop;
-        "image/jpeg" = desktop;
-        "inode/directory" = desktop;
+        "text/*" = junction;
+        "x-scheme-handler/http" = junction;
+        "x-scheme-handler/https" = junction;
+        "application/pdf" = junction;
+        "x-scheme-handler/file" = junction;
+        "image/png" = junction;
+        "image/jpeg" = junction;
+        "inode/directory" = junction;
       };
     };
 
