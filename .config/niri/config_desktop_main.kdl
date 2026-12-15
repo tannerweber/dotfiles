@@ -8,6 +8,7 @@ output "DP-1" {
 output "HDMI-A-1" {
     mode "2560x1440@75.002"
     position x=1080 y=0
+    scale 1.25
 }
 
 spawn-sh-at-startup "zen"
