@@ -35,16 +35,22 @@ let
       name = "nerdy_glyph_searcher";
     in
     pkgs.rustPlatform.buildRustPackage {
-      name = "nerdy_glyph_searcher";
+      name = name;
       src = pkgs.fetchFromGitHub {
         owner = "tannerweber";
-        repo = "nerdy_glyph_searcher";
+        repo = name;
         tag = "v0.1.0";
-        hash = "sha256-ShQfWKywUvULVU7nxuVoO0OWAT1pUFahVzObBF9cpyM=";
+        hash = "sha256-MW0H1lIn5Bqg9B12RiYH3x/NwoaEso7kXWLFwzeT/pQ=";
       };
-      cargoHash = "sha256-swujy+XczCK0Mhr79J9t9OPqr5QyP9o3v4LHrQutsGk=";
+      cargoHash = "sha256-j5MxGV/Ew9Ubo2a88TPGNhTVjH5QYLzVPRmRIE8ie4w=";
 
-      nativeBuildInputs = [ pkgs.installShellFiles ];
+      nativeBuildInputs = [
+        pkgs.pkg-config
+        pkgs.installShellFiles
+      ];
+      buildInputs = [
+        pkgs.fontconfig
+      ];
       postInstall = ''
         installShellCompletion --cmd ${name} \
           --bash <($out/bin/${name} --shell-completion bash) \
