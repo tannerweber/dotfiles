@@ -91,6 +91,8 @@ in
     programs.yazi.enable = true;
 
     programs.fastfetch.enable = true;
+    xdg.configFile."fastfetch/config.jsonc".source = mkSym "${dotDir}/.config/fastfetch/config.jsonc";
+
     programs.htop.enable = true;
     programs.btop.enable = true;
     programs.clock-rs.enable = true;
