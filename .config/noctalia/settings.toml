@@ -14,6 +14,7 @@ end = [
   # "power_profile",
   "bluetooth",
   # "battery",
+  "control-center",
   "clock",
   "notifications"
 ]
@@ -24,8 +25,20 @@ radius = 0
 reserve_space = true
 scale = 1.25
 shadow = false
-start = ["control-center", "active_window"]
+start = ["active_window"]
 widget_spacing = 5
+
+[widget.control-center]
+glyph = "device-nintendo"
+
+[widget.clock]
+format = "%A %b %d  %l:%M %p"
+
+[widget.cpu]
+visualization = "none"
+
+[widget.ram]
+visualization = "none"
 
 [control_center]
 hidden_tabs = ["media", "weather", "calendar"]
@@ -82,12 +95,3 @@ enabled = false
 
 [weather]
 enabled = false
-
-[widget.clock]
-format = "%A %b %d  %l:%M %p"
-
-[widget.cpu]
-visualization = "none"
-
-[widget.ram]
-visualization = "none"
