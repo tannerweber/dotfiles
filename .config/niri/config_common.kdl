@@ -101,6 +101,7 @@ layer-rule {
 }
 
 spawn-at-startup "noctalia"
+spawn-at-startup "nirir_bar" "--app-launcher-command" "fuzzel --text-color ffffffff --background-color 25252bee --border-color 00ffffff --border-width 2 --prompt '' --selection-color 00ffffff --selection-text-color 000000ff --selection-match-color 111111ff --vertical-pad 25 --inner-pad 15 --line-height 25 --input-color ffffffff"
 // spawn-at-startup "quickshell"
 // spawn-at-startup "waybar"
 // spawn-at-startup "swww-daemon"
@@ -198,6 +199,20 @@ switch-events {
 	// lid-close { spawn "swaylock"; }
 	// lid-close { spawn "quickshell" "ipc" "call" "lock" "lockScreen"; }
 	lid-close { spawn "noctalia" "msg" "session " "lock"; }
+}
+
+gestures {
+    dnd-edge-view-scroll {
+        trigger-width 30
+        delay-ms 2000
+        max-speed 500
+    }
+
+    dnd-edge-workspace-switch {
+        trigger-height 50
+        delay-ms 2000
+        max-speed 500
+    }
 }
 
 binds {

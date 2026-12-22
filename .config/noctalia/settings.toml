@@ -83,7 +83,7 @@ offline_mode = true
 settings_show_advanced = false
 
 [shell.panel]
-open_near_click_control_center = true
+open_near_click_control_center = false
 session_placement = "floating"
 session_position = "center"
 

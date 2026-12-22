@@ -5,6 +5,30 @@
   ...
 }:
 
+let
+  nirir-bar =
+    let
+      name = "nirir_bar";
+    in
+    pkgs.rustPlatform.buildRustPackage {
+      name = name;
+      src = pkgs.fetchFromGitHub {
+        owner = "tannerweber";
+        repo = name;
+        tag = "v0.1.0";
+        hash = "sha256-7CQVpgnjHHchPuzNUpit3oyuyV/N5hvbhoNKdwOvSXw=";
+      };
+      cargoHash = "sha256-6Ux0brfC3NaOiQnwhJIGOTJZOVVqb+yKSLF9uqA7i8g=";
+
+      nativeBuildInputs = [
+        pkgs.pkg-config
+      ];
+      buildInputs = [
+        pkgs.gtk4
+        pkgs.gtk4-layer-shell
+      ];
+    };
+in
 {
   options = {
     myModNiriDesktop.enable = lib.mkEnableOption "niri modules";
@@ -21,6 +45,7 @@
       recommendedServices.enable = true;
     };
     environment.systemPackages = with pkgs; [
+      nirir-bar
       # waybar
       # quickshell
       # noctalia-shell
