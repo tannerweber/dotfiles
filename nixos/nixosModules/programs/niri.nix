@@ -16,7 +16,7 @@ let
         owner = "tannerweber";
         repo = name;
         tag = "v0.1.0";
-        hash = "sha256-XT7M3pT8jril9bTrg3mFrMHeai0hntS7RU7XOdXJSZ4=";
+        hash = "sha256-JMBu/NBivoumzIfAvMtaTS5ogWVJYcRxSv0jRI0+6kU=";
       };
       cargoHash = "sha256-6Ux0brfC3NaOiQnwhJIGOTJZOVVqb+yKSLF9uqA7i8g=";
 
