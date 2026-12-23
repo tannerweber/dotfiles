@@ -47,7 +47,7 @@
     networkmanager.enable = true;
   };
 
-  services.displayManager.defaultSession = "plasma";
+  services.displayManager.defaultSession = "niri";
   hardware.bluetooth.enable = true;
 
   programs.nix-ld = {
