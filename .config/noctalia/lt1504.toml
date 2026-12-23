@@ -1,0 +1,17 @@
+[bar.default]
+end = [
+  "tray",
+  "network",
+  "volume",
+  "brightness",
+  "cpu",
+  "ram",
+  "caffeine",
+  "power_profile",
+  "bluetooth",
+  "battery",
+  "control-center",
+  "clock",
+  "notifications"
+]
+start = ["active_window"]

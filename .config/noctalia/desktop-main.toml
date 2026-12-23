@@ -1,0 +1,11 @@
+[bar.default]
+end = [
+  "tray",
+  "network",
+  "volume",
+  "bluetooth",
+  "control-center",
+  "clock",
+  "notifications"
+]
+start = ["active_window"]

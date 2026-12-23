@@ -51,5 +51,6 @@ in
   ];
 
   xdg.configFile."niri/config.kdl".source = mkSym "${dotDir}/.config/niri/config_lt1504.kdl";
+  xdg.configFile."noctalia/lt1504.toml".source = mkSym "${dotDir}/.config/noctalia/lt1504.toml";
   xdg.configFile."gdb/gdbinit".source = mkSym "${dotDir}/.config/gdb/gdbinit";
 }

@@ -59,6 +59,7 @@ in
   ];
 
   xdg.configFile."niri/config.kdl".source = mkSym "${dotDir}/.config/niri/config_desktop_main.kdl";
+  xdg.configFile."noctalia/desktop-main.toml".source = mkSym "${dotDir}/.config/noctalia/desktop-main.toml";
   xdg.configFile."gdb/gdbinit".source = mkSym "${dotDir}/.config/gdb/gdbinit";
   xdg.configFile."MangoHud/MangoHud.conf".source = mkSym "${dotDir}/.config/MangoHud/MangoHud.conf";
 }

@@ -3,21 +3,6 @@ config_version = 14
 [bar.default]
 capsule = true
 center = []
-end = [
-  "tray",
-  "network",
-  "volume",
-  # "brightness",
-  # "cpu",
-  # "ram",
-  # "caffeine",
-  # "power_profile",
-  "bluetooth",
-  # "battery",
-  "control-center",
-  "clock",
-  "notifications"
-]
 font_weight = 400
 margin_ends = 0
 panel_overlap = 0
@@ -25,7 +10,6 @@ radius = 0
 reserve_space = true
 scale = 1.25
 shadow = false
-start = ["active_window"]
 widget_spacing = 5
 
 [widget.control-center]
