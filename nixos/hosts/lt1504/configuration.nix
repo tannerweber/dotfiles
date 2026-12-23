@@ -6,14 +6,12 @@
 
 {
   myModLocality.enable = true;
-  myModAppImage.enable = true;
   myModCliPrograms.enable = true;
   myModNiriDesktop.enable = true;
   myModVim.enable = true;
   myModZenBrowser.enable = true;
   myModAudio.enable = true;
   myModFlatpak.enable = true;
-  myModIotSecurity.enable = true;
   myModKanata.enable = true;
   myModKde.enable = true;
   myModPlasmaLoginManager.enable = true;
@@ -49,9 +47,6 @@
   };
 
   services.displayManager.defaultSession = "niri";
-  programs.nix-ld.enable = true;
-  services.system76-scheduler.enable = true;
-  services.printing.enable = true;
 
   # Don't forget to set a password with ‘passwd’.
   users.users = {
@@ -61,9 +56,6 @@
       extraGroups = [
         "networkmanager"
         "wheel"
-        "dialout"
-        "ubertooth"
-        "plugdev"
       ];
       shell = pkgs.fish;
     };
